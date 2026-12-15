@@ -64,9 +64,9 @@ python app.py
 
 When startup succeeds, the terminal displays:
 
-```text
+
 * Running on [http://127.0.0.1:5000](http://127.0.0.1:5000)
-```
+
 
 Open **`http://127.0.0.1:5000/`** in your web browser. On first launch, `app.py` automatically initializes `realorai.db` with `users` and `scan_history` tables.
 
