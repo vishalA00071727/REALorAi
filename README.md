@@ -16,8 +16,6 @@ REALorAI/
 │   └── index.html             # Frontend UI (sample gallery, dropzone, results, auth & password reset modals)
 └── static/
     └── samples/               # Sample REAL and AI-generated images for one-click testing
-
-
 ```
 
 > **Note on Model Weights (`convnext_tiny_cifake.pt`):** Because PyTorch checkpoint files exceed GitHub's standard file size limit, `convnext_tiny_cifake.pt` is excluded from GitHub via `.gitignore` and stored locally in the project root directory alongside `app.py`.
@@ -64,9 +62,9 @@ python app.py
 
 When startup succeeds, the terminal displays:
 
-
+```text
 * Running on [http://127.0.0.1:5000](http://127.0.0.1:5000)
-
+```
 
 Open **`http://127.0.0.1:5000/`** in your web browser. On first launch, `app.py` automatically initializes `realorai.db` with `users` and `scan_history` tables.
 
