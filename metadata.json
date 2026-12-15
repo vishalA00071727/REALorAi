@@ -1,0 +1,24 @@
+{
+    "model_name": "ConvNeXt-Tiny",
+    "num_classes": 2,
+    "label_mapping": {
+        "0": "FAKE",
+        "1": "REAL"
+    },
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "input_size": [
+        224,
+        224
+    ]
+}
